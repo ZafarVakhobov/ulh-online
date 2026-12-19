@@ -31,10 +31,10 @@
                 src: "./banner-client1.png",
                 alt: "Dastur",
                 action: "link",
-                href: "https://t.me/ulh_releases/16",
+                href: "https://t.me/ulh_releases/20",
                 target: "_blank",
                 startDate: "2026-10-31",
-                endDate: "2026-12-31"
+                endDate: "2030-12-31"
             },
             {
                 id: "ad_client2",
