@@ -31,7 +31,7 @@
                 src: "./banner-client1.png",
                 alt: "Dastur",
                 action: "link",
-                href: "https://t.me/ulh_releases/20",
+                href: "https://t.me/ulh_releases/28",
                 target: "_blank",
                 startDate: "2026-10-31",
                 endDate: "2030-12-31"
@@ -44,7 +44,7 @@
                 href: "https://drive.google.com/drive/folders/1P9yTHe0HV6yMt7peiYwUn_LfN5kKmoVY?usp=sharing",
                 target: "_blank",
                 startDate: "2026-11-05",
-                endDate: "2026-12-05"
+                endDate: "2029-12-05"
             }
         ]
     };
