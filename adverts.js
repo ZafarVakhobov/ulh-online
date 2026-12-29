@@ -31,7 +31,7 @@
                 src: "./banner-client1.png",
                 alt: "Dastur",
                 action: "link",
-                href: "https://t.me/ulh_releases/28",
+                href: "https://t.me/ulh_releases/32",
                 target: "_blank",
                 startDate: "2026-10-31",
                 endDate: "2030-12-31"
